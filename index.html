@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              /* Primary */
+              "light-red": "hsl(0, 100%, 67%)",
+              "orangey-yellow": "hsl(39, 100%, 56%)",
+              "green-teal": "hsl(166, 100%, 37%)",
+              "cobalt-blue": "hsl(234, 85%, 45%)",
+
+              /* Neutral */
+              "pale-blue": "hsl(221, 100%, 96%)",
+              "light-lavender": "hsl(241, 100%, 89%)",
+              "dark-gray-blue": "hsl(224, 30%, 27%)",
+            },
+            backgroundImage: {
+              "gradient-primary":
+                "linear-gradient(180deg, hsl(252, 100%, 67%), hsl(241, 81%, 54%))",
+              "circle-accent":
+                "radial-gradient(circle at center, hsla(256,72%,46%,1) 0%, hsla(241,72%,46%,0) 70%)",
+              "score-circle":
+                "radial-gradient(circle at top, hsla(256,72%,46%,1) 0%, hsla(241,72%,46%,0) 100%)",
+            },
+            boxShadow: {
+              "hard-black": "8px 8px 0px 0px #000",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Results summary component</title>
+  </head>
+  <body
+    class="bg-pale-blue min-h-screen md:flex md:justify-center md:items-center text-[18px] text-center"
+  >
+    <div
+      class="flex flex-col md:flex-row justify-center bg-white w-full mt-0 max-w-xl rounded-2xl overflow-hidden"
+    >
+      <div
+        class="bg-gradient-primary rounded-2xl md:w-1/2 text-light-lavender px-20 md:px-6 p-6"
+      >
+        <h2 class="font-semibold text-md mt-2">Your Result</h2>
+        <div
+          class="rounded-full mt-3 bg-score-circle block w-32 h-32 flex items-center justify-center flex-col mx-auto mt-6"
+        >
+          <span class="text-white block text-5xl font-semibold">76</span>
+          <span class="text-xs text-gray-400">of 100</span>
+        </div>
+        <h3 class="text-white font-semibold text-2xl mt-2">Great</h3>
+        <p class="text-sm my-3">
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </div>
+      <div class="md:w-1/2 p-6 px-20 md:px-6">
+        <h2 class="text-start font-semibold text-dark-gray-blue">Summary</h2>
+        <ul class="space-y-4 mt-4 text-sm">
+          <li
+            class="flex justify-between px-4 py-4 md:py-2 bg-red-50 rounded-lg"
+          >
+            <div class="flex gap-1">
+              <img src="./assets/images/icon-reaction.svg" alt="" />
+              <span class="text-light-red">Reaction</span>
+            </div>
+            <div>
+              <span class="text-dark-gray-blue">80</span>
+              <span class="text-gray-400">/ 100</span>
+            </div>
+          </li>
+          <li
+            class="flex justify-between px-4 py-4 md:py-2 bg-yellow-50 rounded-lg"
+          >
+            <div class="flex gap-1">
+              <img src="./assets/images/icon-memory.svg" alt="" />
+              <span class="text-orangey-yellow">Memory</span>
+            </div>
+            <div>
+              <span class="text-dark-gray-blue">80</span>
+              <span class="text-gray-400">/ 100</span>
+            </div>
+          </li>
+          <li
+            class="flex justify-between px-4 py-4 md:py-2 bg-green-50 rounded-lg"
+          >
+            <div class="flex gap-1">
+              <img src="./assets/images/icon-verbal.svg" alt="" />
+              <span class="text-green-teal">Verbal</span>
+            </div>
+            <div>
+              <span class="text-dark-gray-blue">80</span>
+              <span class="text-gray-400">/ 100</span>
+            </div>
+          </li>
+          <li
+            class="flex justify-between px-4 py-4 md:py-2 bg-blue-50 rounded-lg"
+          >
+            <div class="flex gap-1">
+              <img src="./assets/images/icon-visual.svg" alt="" />
+              <span class="text-cobalt-blue">Reaction</span>
+            </div>
+            <div>
+              <span class="text-dark-gray-blue">80</span>
+              <span class="text-gray-400">/ 100</span>
+            </div>
+          </li>
+        </ul>
+        <a
+          class="mt-6 text-white text-sm font-semibold block rounded-full bg-dark-gray-blue py-5 md:py-3"
+          href="#"
+          >Continue</a
+        >
+      </div>
+    </div>
+  </body>
+</html>
